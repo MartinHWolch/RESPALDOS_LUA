@@ -1,0 +1,14 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rblx
+*.rbxl.local
+*.rbxlx.local
+*.rbxm.local
+*.rbxmx.local
+__rbxcsync__
+.rojo
+*.code-workspace
+.DS_Store
+Thumbs.db
